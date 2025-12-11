@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Contact Us - PT. Utama Sinergi Sejati</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#3B82F6", // A brighter blue for accents
+                        "background-light": "#ffffff",
+                        "background-dark": "#0B132B", // Deep blue
+                        "surface-dark": "#1C2541", // Slightly lighter blue for surfaces
+                        "border-dark": "#3A506B", // Muted blue for borders
+                        "text-primary-dark": "#F0F4F8", // Off-white for primary text
+                        "text-secondary-dark": "#A8B2C5", // Lighter grey-blue for secondary text
+                        "text-tertiary-dark": "#6B7D97", // Darker grey-blue for tertiary text
+                    },
+                    fontFamily: {
+                        "display": ["Manrope", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.5rem",
+                        "lg": "0.75rem",
+                        "xl": "1rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+            font-size: 20px;
+        }
+        .form-input-dark {
+            background-color: transparent;
+            border: 1px solid var(--tw-color-border-dark);
+            border-radius: 0.5rem;
+            padding: 0.75rem 1rem;
+            color: var(--tw-color-text-primary-dark);
+            transition: border-color 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+        }
+        .form-input-dark::placeholder {
+            color: var(--tw-color-text-tertiary-dark);
+        }
+        .form-input-dark:focus {
+            outline: none;
+            border-color: var(--tw-color-primary);
+            box-shadow: 0 0 0 2px rgba(59, 130, 246, 0.3);
+            --tw-ring-shadow: none;
+        }
+    </style>
+</head>
+<body class="font-display bg-background-dark text-text-primary-dark">
+<div class="relative flex h-auto min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+<div class="layout-container flex h-full grow flex-col">
+<div class="flex flex-1 justify-center py-5">
+<div class="layout-content-container flex flex-col max-w-7xl flex-1 px-4 md:px-8">
+<header class="flex items-center justify-between whitespace-nowrap px-4 py-3">
+<div class="flex items-center gap-4 text-text-primary-dark">
+<div class="size-7 text-primary">
+<svg fill="currentColor" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path d="M42.4379 44C42.4379 44 36.0744 33.9038 41.1692 24C46.8624 12.9336 42.2078 4 42.2078 4L7.01134 4C7.01134 4 11.6577 12.932 5.96912 23.9969C0.876273 33.9029 7.27094 44 7.27094 44L42.4379 44Z"></path>
+</svg>
+</div>
+<h2 class="text-text-primary-dark text-lg font-bold leading-tight tracking-[-0.015em]">PT. Utama Sinergi Sejati</h2>
+</div>
+<div class="hidden md:flex flex-1 justify-end gap-8">
+<div class="flex items-center gap-9">
+<a class="text-text-secondary-dark hover:text-primary text-sm font-medium leading-normal transition-colors" href="#">Home</a>
+<a class="text-text-secondary-dark hover:text-primary text-sm font-medium leading-normal transition-colors" href="#">About Us</a>
+<a class="text-text-secondary-dark hover:text-primary text-sm font-medium leading-normal transition-colors" href="#">Products</a>
+<a class="text-text-secondary-dark hover:text-primary text-sm font-medium leading-normal transition-colors" href="#">Services</a>
+<a class="text-primary text-sm font-bold leading-normal" href="#">Contact</a>
+</div>
+<button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-full h-10 px-5 bg-primary text-white text-sm font-bold leading-normal tracking-[-0.01em] hover:bg-blue-500 transition-colors">
+<span class="truncate">Request a Quote</span>
+</button>
+</div>
+<button class="md:hidden flex items-center justify-center p-2 rounded-lg text-text-primary-dark">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</header>
+<main class="flex flex-col gap-24 md:gap-32 py-16 md:py-24">
+<div class="flex flex-col items-center text-center gap-4 max-w-4xl mx-auto w-full px-4">
+<div class="inline-flex items-center gap-3 px-4 py-2 bg-surface-dark border border-border-dark rounded-full">
+<span class="material-symbols-outlined text-primary text-base">connect_without_contact</span>
+<p class="text-primary text-sm font-medium">Get in Touch</p>
+</div>
+<h1 class="text-text-primary-dark text-5xl md:text-7xl font-black leading-tight tracking-tighter">Let's build together.</h1>
+<p class="text-text-secondary-dark text-base md:text-lg font-normal leading-relaxed max-w-2xl">We're here to help and answer any question you might have. We look forward to hearing from you and turning your ideas into reality.</p>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-5 gap-12 lg:gap-8 max-w-6xl mx-auto w-full">
+<aside class="lg:col-span-2 flex flex-col gap-10">
+<div class="space-y-6">
+<div class="flex items-start gap-4">
+<div class="bg-surface-dark p-3 rounded-lg flex items-center justify-center border border-border-dark"><span class="material-symbols-outlined text-primary">alternate_email</span></div>
+<div>
+<h3 class="text-text-primary-dark text-base font-semibold leading-normal">General Inquiries</h3>
+<p class="text-text-secondary-dark text-sm mt-1 hover:text-primary transition-colors cursor-pointer">info@utama.co.id</p>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<div class="bg-surface-dark p-3 rounded-lg flex items-center justify-center border border-border-dark"><span class="material-symbols-outlined text-primary">call</span></div>
+<div>
+<h3 class="text-text-primary-dark text-base font-semibold leading-normal">Call Us</h3>
+<p class="text-text-secondary-dark text-sm mt-1 hover:text-primary transition-colors cursor-pointer">+62 22 123 4560</p>
+</div>
+</div>
+</div>
+<div class="border-t border-border-dark"></div>
+<div class="space-y-6">
+<h3 class="text-text-primary-dark font-semibold text-xl">Department Contacts</h3>
+<div class="grid grid-cols-1 gap-5">
+<div class="flex flex-col gap-1">
+<p class="text-text-primary-dark text-sm font-semibold">Marketing Support</p>
+<p class="text-text-secondary-dark text-sm">marketing@utama.co.id / +62 22 123 4567</p>
+</div>
+<div class="flex flex-col gap-1">
+<p class="text-text-primary-dark text-sm font-semibold">Technical Support</p>
+<p class="text-text-secondary-dark text-sm">technical@utama.co.id / +62 22 123 4568</p>
+</div>
+<div class="flex flex-col gap-1">
+<p class="text-text-primary-dark text-sm font-semibold">Customer Support</p>
+<p class="text-text-secondary-dark text-sm">customer@utama.co.id / +62 22 123 4569</p>
+</div>
+</div>
+</div>
+</aside>
+<section class="lg:col-span-3 flex flex-col gap-8 p-8 md:p-10 bg-surface-dark border border-border-dark rounded-xl">
+<div class="flex flex-col gap-3">
+<h2 class="text-text-primary-dark text-3xl font-bold tracking-tight">Send us a message</h2>
+<p class="text-text-secondary-dark">Our team will get back to you within 24 hours.</p>
+</div>
+<form class="flex flex-col gap-6">
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+<input class="form-input-dark w-full" placeholder="Your Name" type="text"/>
+<input class="form-input-dark w-full" placeholder="Your Email" type="email"/>
+</div>
+<input class="form-input-dark w-full" placeholder="Subject" type="text"/>
+<textarea class="form-input-dark w-full min-h-[120px]" placeholder="Your Message" rows="4"></textarea>
+<button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-11 px-6 bg-primary text-white text-base font-bold leading-normal tracking-[-0.01em] self-start hover:bg-blue-500 transition-colors">
+<span class="truncate">Send Message</span>
+</button>
+</form>
+</section>
+</div>
+<section class="flex flex-col gap-12 max-w-6xl mx-auto w-full">
+<div class="flex flex-col items-center text-center gap-3">
+<h2 class="text-text-primary-dark text-4xl font-bold tracking-tight">Our Locations</h2>
+<p class="text-text-secondary-dark text-base max-w-2xl">Visit our offices or get in touch with our teams across Indonesia.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<a class="flex flex-col group bg-surface-dark border border-border-dark rounded-xl overflow-hidden hover:border-primary/80 hover:-translate-y-1 transition-all duration-300" href="#">
+<div class="w-full h-48 bg-center bg-no-repeat bg-cover" data-alt="Map showing Bandung location" data-location="Bandung" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBhfk2WZ6tvIuI9TgttLPsnqhTZm_CdP1_b_4HCaKLNrbZ-vobFLx6VeH2di26afhmQMpmorhBHBUQHE0ErhXDl-xr4X9cox6QW0KD_SciOH89loRPGqzxPVT5sUNV8H7OxMJ_GeBVOF9sosoak6x3FhbEptvfqNYpVVenTLR1we-N9bSgjquB1Et7xd5kuUYsaMUFnAldGY_gA0vBHbZvluEQoBcnWPM9nm6X4vlsZbjrbrAQkWME7W_4xblbjF2Ec3fO2OhRJIGLc");'></div>
+<div class="p-5 flex-1 flex flex-col">
+<h3 class="text-text-primary-dark text-lg font-bold">Bandung Office</h3>
+<p class="text-text-secondary-dark text-sm mt-2 flex-1">Jl. Industri No. 123, Cikutra, Bandung, Jawa Barat 40132, Indonesia</p>
+<div class="flex items-center text-primary text-sm font-semibold mt-4">
+<span>Get Directions</span>
+<span class="material-symbols-outlined text-base ml-1 transform group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</div>
+</div>
+</a>
+<a class="flex flex-col group bg-surface-dark border border-border-dark rounded-xl overflow-hidden hover:border-primary/80 hover:-translate-y-1 transition-all duration-300" href="#">
+<div class="w-full h-48 bg-center bg-no-repeat bg-cover" data-alt="Map showing Workshop location" data-location="Workshop" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDzbj5a2KvwN3kauzpGj_mgwZpNO7LTU9bko1Xaas9SZS8atChvchOT61qC25akfiDSYb5qVBeHgyRtv4PkdzpwRWWF7zN2RRVKdhbtoiEhpiMMVwjPgRkJwJcG2MvAmAUGK8qcck08MHK3Hu2-14er-PA0AdrdYGxkAJB5eOvptPo8qbZGUJQdBUt7OtwITT7-7mngCvFm8l57EP--4FFQVE1Vjx9t-sr0MLANZQzM9hVqXG6cvrPtgZnQA8SmNOR-J2vrKYsrPR1u");'></div>
+<div class="p-5 flex-1 flex flex-col">
+<h3 class="text-text-primary-dark text-lg font-bold">Workshop</h3>
+<p class="text-text-secondary-dark text-sm mt-2 flex-1">Kawasan Industri Kopo, Blok B5, Margaasih, Bandung, Jawa Barat 40214, Indonesia</p>
+<div class="flex items-center text-primary text-sm font-semibold mt-4">
+<span>Get Directions</span>
+<span class="material-symbols-outlined text-base ml-1 transform group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</div>
+</div>
+</a>
+<a class="flex flex-col group bg-surface-dark border border-border-dark rounded-xl overflow-hidden hover:border-primary/80 hover:-translate-y-1 transition-all duration-300" href="#">
+<div class="w-full h-48 bg-center bg-no-repeat bg-cover" data-alt="Map showing Surabaya location" data-location="Surabaya" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuA8DNvRtQFcO6xfCBzU4xXhI7PXYoHoitazyfkjuVuf35i9vn35NJ6AI3idR-WDKtnOTu-rShOyWc8osHWxf5htxlIhFm3sCuyXOw39nI0ygw7dnIgVp_x6L2_FGFBr7FnK0wydwgnWzRHH000IkRL_cdSgtsHsHdFAm04fHzN0nU7sZbXG29IyuPY9LKukYKS0Uw24gBc1hPVDoJpTS2zHE2pIvm3GejV_9PugrzueirlvLK2yjytEDJcYPgyOJy22pfSLhV_aBJnY");'></div>
+<div class="p-5 flex-1 flex flex-col">
+<h3 class="text-text-primary-dark text-lg font-bold">Surabaya Office</h3>
+<p class="text-text-secondary-dark text-sm mt-2 flex-1">Jl. Jend. Sudirman No. 45, Embong Kaliasin, Surabaya, Jawa Timur 60271, Indonesia</p>
+<div class="flex items-center text-primary text-sm font-semibold mt-4">
+<span>Get Directions</span>
+<span class="material-symbols-outlined text-base ml-1 transform group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</div>
+</div>
+</a>
+</div>
+</section>
+</main>
+<footer class="bg-surface-dark border-t border-border-dark rounded-t-xl px-4 py-12 mt-16">
+<div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-4 gap-12">
+<div class="flex flex-col gap-4 md:col-span-1">
+<div class="flex items-center gap-3">
+<div class="size-7 text-primary">
+<svg fill="currentColor" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path d="M42.4379 44C42.4379 44 36.0744 33.9038 41.1692 24C46.8624 12.9336 42.2078 4 42.2078 4L7.01134 4C7.01134 4 11.6577 12.932 5.96912 23.9969C0.876273 33.9029 7.27094 44 7.27094 44L42.4379 44Z"></path>
+</svg>
+</div>
+<h2 class="text-text-primary-dark text-lg font-bold">PT. Utama Sinergi Sejati</h2>
+</div>
+<p class="text-text-secondary-dark text-sm">Your trusted partner in industrial solutions, delivering quality and excellence since 2005.</p>
+</div>
+<div class="md:col-span-3 grid grid-cols-2 md:grid-cols-3 gap-8">
+<div>
+<h3 class="text-text-primary-dark text-base font-semibold">Quick Links</h3>
+<ul class="mt-4 space-y-3">
+<li><a class="text-text-secondary-dark hover:text-primary text-sm transition-colors" href="#">Home</a></li>
+<li><a class="text-text-secondary-dark hover:text-primary text-sm transition-colors" href="#">About Us</a></li>
+<li><a class="text-text-secondary-dark hover:text-primary text-sm transition-colors" href="#">Products</a></li>
+<li><a class="text-text-secondary-dark hover:text-primary text-sm transition-colors" href="#">Services</a></li>
+</ul>
+</div>
+<div>
+<h3 class="text-text-primary-dark text-base font-semibold">Contact Us</h3>
+<ul class="mt-4 space-y-3">
+<li class="flex items-start gap-2">
+<span class="material-symbols-outlined text-base text-text-tertiary-dark mt-0.5">mail</span>
+<a class="text-text-secondary-dark hover:text-primary text-sm transition-colors" href="mailto:info@utama.co.id">info@utama.co.id</a>
+</li>
+<li class="flex items-start gap-2">
+<span class="material-symbols-outlined text-base text-text-tertiary-dark mt-0.5">call</span>
+<a class="text-text-secondary-dark hover:text-primary text-sm transition-colors" href="tel:+62221234567">+62 22 123 4567</a>
+</li>
+</ul>
+</div>
+<div>
+<h3 class="text-text-primary-dark text-base font-semibold">Location</h3>
+<p class="mt-4 text-text-secondary-dark text-sm leading-relaxed">Jl. Industri No. 123, Cikutra, Bandung, Jawa Barat 40132, Indonesia</p>
+</div>
+</div>
+</div>
+<div class="mt-12 pt-8 border-t border-border-dark text-center text-sm text-text-secondary-dark">© 2024 PT. Utama Sinergi Sejati. All rights reserved.</div>
+</footer>
+</div>
+</div>
+</div>
+</div>
+
+</body></html>

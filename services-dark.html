@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html class="scroll-smooth dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Service Page - PT. Utama Sinergi Sejati</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<style type="text/tailwindcss">
+        @layer base {
+            :root {
+                --background: 224 71% 4%;--foreground: 210 40% 98%;--muted: 217 33% 17%;--muted-foreground: 215 20% 65%;--card: 222 47% 11%;--card-foreground: 210 40% 98%;--popover: 224 71% 4%;--popover-foreground: 210 40% 98%;--primary: 210 40% 98%;--primary-foreground: 222 47% 11%;--secondary: 217 33% 17%;--secondary-foreground: 210 40% 98%;--accent: 217 33% 17%;--accent-foreground: 210 40% 98%;--border: 217 33% 17%;--input: 217 33% 17%;--ring: 216 34% 17%;--radius: 0.5rem;
+            }
+        }
+        body {
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        .glow-effect {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle, rgba(59, 130, 246, 0.1), transparent 70%);
+            transform: translate(-50%, -50%);
+            pointer-events: none;
+            z-index: 0;
+            opacity: 0;
+            transition: opacity 0.5s ease;
+        }
+        .group:hover .glow-effect, .group:focus-within .glow-effect {
+            opacity: 1;
+        }
+    </style>
+<script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        'brand-blue': '#3B82F6',
+                        background: 'hsl(var(--background))',
+                        foreground: 'hsl(var(--foreground))',
+                        muted: 'hsl(var(--muted))',
+                        'muted-foreground': 'hsl(var(--muted-foreground))',
+                        card: 'hsl(var(--card))',
+                        'card-foreground': 'hsl(var(--card-foreground))',
+                        popover: 'hsl(var(--popover))',
+                        'popover-foreground': 'hsl(var(--popover-foreground))',
+                        primary: 'hsl(var(--primary))',
+                        'primary-foreground': 'hsl(var(--primary-foreground))',
+                        secondary: 'hsl(var(--secondary))',
+                        'secondary-foreground': 'hsl(var(--secondary-foreground))',
+                        accent: 'hsl(var(--accent))',
+                        'accent-foreground': 'hsl(var(--accent-foreground))',
+                        border: 'hsl(var(--border))',
+                        input: 'hsl(var(--input))',
+                        ring: 'hsl(var(--ring))',
+                    },
+                    fontFamily: {
+                        display: ["Inter", "sans-serif"],
+                    },
+                    borderRadius: {
+                        DEFAULT: "0.75rem", // 12px
+                        lg: "1rem", // 16px
+                        xl: "1.5rem", // 24px
+                    },
+                },
+            },
+        };
+    </script>
+</head>
+<body class="font-display bg-background text-foreground selection:bg-brand-blue/30">
+<div id="root">
+<header class="sticky top-0 z-50 w-full border-b border-border/50 bg-background/80 backdrop-blur-sm">
+<div class="container mx-auto px-4 sm:px-6 lg:px-8">
+<div class="flex h-20 items-center justify-between">
+<a class="flex items-center space-x-3" href="#">
+<img alt="Company Logo" class="h-8 w-8" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAzhlFzItMEqAPs10dXbz-O4WSR56VJXVCMfU0qPW_Mkd_DymYl-ftW8N0eqnNKqRyONI5aNS4X_WfHGxqfulxUCPui24UK8MTLDXpaEmucdgehSXr04EwGYPocLAea6rUgwG2OYoBuPHJMuWvArjTJOGwoOXAS-GTo5tdHLaRQX9Hca_MaxBBj35wBJNf-ztVbbu2i-acNcEptvJvEficq29aJV8jikbYL1PhcWS3cyjTRcVFUu5prxTuLLgRrZrcOAvMc7Tvjvzad"/>
+<span class="font-bold text-lg text-foreground tracking-tight">PT. UTAMA SINERGI SEJATI</span>
+</a>
+<nav class="hidden md:flex items-center space-x-8 text-sm font-medium text-muted-foreground">
+<a class="hover:text-foreground transition-colors" href="#">Home</a>
+<a class="hover:text-foreground transition-colors" href="#">About</a>
+<a class="text-foreground font-semibold" href="#">Service</a>
+<a class="hover:text-foreground transition-colors" href="#">Portfolio</a>
+<a class="hover:text-foreground transition-colors" href="#">Contact</a>
+</nav>
+<button class="md:hidden p-2 rounded-md text-muted-foreground hover:bg-muted">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</div>
+</header>
+<main>
+<section class="relative py-28 sm:py-40">
+<div class="absolute inset-0 -z-10 bg-[radial-gradient(ellipse_80%_80%_at_50%_-20%,rgba(59,130,246,0.3),rgba(255,255,255,0))]"></div>
+<div class="container mx-auto px-4 sm:px-6 lg:px-8">
+<div class="max-w-3xl mx-auto text-center">
+<h1 class="text-5xl sm:text-7xl font-black tracking-tighter text-transparent bg-clip-text bg-gradient-to-br from-white to-slate-400 leading-tight">
+                            Our Services &amp; Solutions
+                        </h1>
+<p class="mt-6 max-w-2xl mx-auto text-lg text-muted-foreground">
+                            We deliver innovative and reliable industrial solutions, from automation to IoT, engineered to drive your success forward.
+                        </p>
+</div>
+</div>
+</section>
+<section class="pb-24 sm:pb-32">
+<div class="container mx-auto px-4 sm:px-6 lg:px-8">
+<div class="space-y-24">
+<div class="space-y-12">
+<div class="text-center">
+<h2 class="text-4xl font-bold tracking-tight text-foreground">Core Competencies</h2>
+<p class="mt-4 text-muted-foreground max-w-2xl mx-auto">Our expertise spans across critical industrial technologies, ensuring comprehensive and effective solutions.</p>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-4 md:gap-6">
+<div class="flex flex-col items-center text-center space-y-3 p-4 bg-card/50 rounded-lg border border-border transition-colors hover:bg-muted/60 hover:border-brand-blue/50">
+<img alt="Industrial Computer &amp; Automation Equipment icon" class="h-10 w-10" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDXNEWxg1gytZpcQm97kyj8aDz1sI64gi8tVYvjNtB1K99JEmaaeQtf2TjqmlCMKpZnjZiuRzvnZ8TxyfQ5o7fLEkN594OVQuB84NSMeHJffClJuR5ana2x1HIkcK3YZaaEdY317Wunoz7QAJmM4U1pMVpWC1z9lNrvn03oxSbCJ52rUmWQ7AllrQPiFnCIQSEla0gSUE077BO1oLB4MBHBX22V0qdpH7r4QBvHmUn5JGnjpO1PrOfvHrl58fUuGrvmv8x6SuNUUDJ2"/>
+<h3 class="font-semibold text-sm text-foreground">Industrial Computer &amp; Automation</h3>
+</div>
+<div class="flex flex-col items-center text-center space-y-3 p-4 bg-card/50 rounded-lg border border-border transition-colors hover:bg-muted/60 hover:border-brand-blue/50">
+<img alt="SCADA HMI Industries icon" class="h-10 w-10" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCt7Vkr7fjNu06NO-cf0n_nbADYJMieKnoPe2zMROp8auL5tlCaI2k2TVyC42Fb4MUi8Gaw98ZoaP3uKB3R_tqwJOgECdqhnNWCoQasuUQCqbsSIWynkOxkhcbhTVjphteRb1BC2Aoa67lKmP_A9keHQs-Dy9rjEFnaKGtcSx-q0SJoPebkzs-4Ys7LkapWgo0x7AyIX5K49qefMSCoCZuqy91_Zs6oWxBPxKi8NCH8HDR87rTHHXm6wc0Gw9dBhj5xcEG6f344jie1"/>
+<h3 class="font-semibold text-sm text-foreground">SCADA HMI Industries</h3>
+</div>
+<div class="flex flex-col items-center text-center space-y-3 p-4 bg-card/50 rounded-lg border border-border transition-colors hover:bg-muted/60 hover:border-brand-blue/50">
+<img alt="PLC Programming icon" class="h-10 w-10" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC5i0rHFduhADaE9mxGVKYzdCBbS7i7irgiA5S2jpYLHX2yz-MfuyVYi3lXsKvmBtRtZ_TqOKoZdTty_PhRZSuXVgeuzMveuK5zmwr0Djfj-JRgVIoCSC25hYtY-1DZL_2STUwxCn6OyBeDmsS6GPr-gF-APj_NQHhWdjXz3qMLmo4N7in78JdRKn4PBzNGiqSlDbDzObf_eA1TV_mOYe84xFPODJPz0fUPYZhmKYF2ktkimYtf0-mc-h37n5xKTl4ZQwG5GwPp9tTK"/>
+<h3 class="font-semibold text-sm text-foreground">PLC Programming</h3>
+</div>
+<div class="flex flex-col items-center text-center space-y-3 p-4 bg-card/50 rounded-lg border border-border transition-colors hover:bg-muted/60 hover:border-brand-blue/50">
+<img alt="Andon System icon" class="h-10 w-10" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCQJUcwqGwVfq5YgRl5WJ1YKKWpe2N2P0sFSYLgDrWjpwJ1MNIix2gpD3Gdae_gj5pyn1qvvEAyqASGD2rX39_Mnh3JOAa_cjds6L7Kgy_r8-WGHFSW7kXgGG0pIqJEHAsp90Rk1HuM-DHVrN74zmaGf1DtIN9QlFSS0-7ji6P2GgMPVntbE-kk4qzAIvkGBKXoxHHpU_tVJRZUFCe9vqmTnnD25MKYVTRvH-m2rbNgn6uF9ybn115TK1ZGYoF3SrDWcjdv28UOCKN0"/>
+<h3 class="font-semibold text-sm text-foreground">Andon System</h3>
+</div>
+<div class="flex flex-col items-center text-center space-y-3 p-4 bg-card/50 rounded-lg border border-border transition-colors hover:bg-muted/60 hover:border-brand-blue/50">
+<img alt="IT &amp; Software Engineering icon" class="h-10 w-10" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBmezTawCGjrSazXx7eIv0Nx_jqyKXUZnzSg-90R0-XQ0nVIGA4pv9Th-LWL6XNDLrg4mQQD9W8_58fCSzZLi3pAxWPMwmtJkRHN_66--H89dGpGgO9iT0x95sfqTyQL7j3hqjha82r185WFAmso1g3H04SDLJ2hTjvXziKnxMeMgj4R_-eOICM0t96ToQpt_7rNVKFgYOnIS_47PSwCEykvmp24CwCoExV-jP0tJMt2WgC274gPSoxp2Rf5Yp3LuT-KpKKnMlSHeGz"/>
+<h3 class="font-semibold text-sm text-foreground">IT &amp; Software Engineering</h3>
+</div>
+<div class="flex flex-col items-center text-center space-y-3 p-4 bg-card/50 rounded-lg border border-border transition-colors hover:bg-muted/60 hover:border-brand-blue/50">
+<img alt="Software Implementation icon" class="h-10 w-10" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBZrXg9zwnwX_6DwN7aMHLOGvjcFV3TaVUjt5imovZy-xPj2-pzvKwMG8JKjNV7BgRMcp0dVY58NTYz4rBlUxavRrxW2c-1ksKFqeAmGSJ5F4L7uhUZg7i-GcD6TzanO566Zb63v5cih4kio5l9rGDwrCVdyjavXsppm4RdEX2AXI6TUoO6IzCY9o1JO0ZpgdIxUB4ZaufB4VYzPOBtUbFVO1BIYKsns2Nl9DhWRifaqeKCZ38qjhlqWu_Xa_rjBVlG2nQVtkVIEGDJ"/>
+<h3 class="font-semibold text-sm text-foreground">Software Integration</h3>
+</div>
+<div class="flex flex-col items-center text-center space-y-3 p-4 bg-card/50 rounded-lg border border-border transition-colors hover:bg-muted/60 hover:border-brand-blue/50">
+<img alt="System Integrator icon" class="h-10 w-10" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBbPvkDKwpntz3m2aZDIqytEEI8sCrD0ezqduu39W7eGbj183D-E7kRwcI8feanOVO0zxW87dutMu7i7ldJM7457cfEbaGmD-V-Hz1EtnNabYYfMnPf3g9957PgpKoL6Fr0wLs7B0bR0R-FSNN5KdIdXUtxMBVhCIO45YZ5lqVxRmDhZ-LViS_8Wr_I6sJ3-SHHZYC1FrHYQesz1X0RzE-FSPYgBzDWBN08vuS_4Jg5Gw8cEBox7kBi5XEx1KdfFDwPysktvyXwNrrv"/>
+<h3 class="font-semibold text-sm text-foreground">System Integrator</h3>
+</div>
+<div class="flex flex-col items-center text-center space-y-3 p-4 bg-card/50 rounded-lg border border-border transition-colors hover:bg-muted/60 hover:border-brand-blue/50">
+<img alt="Industrial Remote Monitoring icon" class="h-10 w-10" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCSFS-MSAM9NnrXLsVis-pVDPIm0BqWDV1JVnZ9ADf2vojuakyg6mndWWFh5wxBYTa_p46LCP2IGjNufdKznfPAN1ZW-GwbptCWMNt9_SjUc20erVxgC8qNpH8swbELhvfkR35T2LqRN7uG5USpNk89CTOSzSg957FU6Q4xH0qjZ_S1JdvvTmjrKGNyyyGDdby-sVP9ozhAWA5fzjbLk0JKqgcFUPZdpiwEFmjHewXJrCQnomW6ZLDS2wglQ0nsrITgqOXQVmrR5WrL"/>
+<h3 class="font-semibold text-sm text-foreground">Remote Monitoring</h3>
+</div>
+<div class="flex flex-col items-center text-center space-y-3 p-4 bg-card/50 rounded-lg border border-border transition-colors hover:bg-muted/60 hover:border-brand-blue/50">
+<img alt="Electronics &amp; Instrument Technology icon" class="h-10 w-10" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDuLih58OSpArRDJi-lyH5NK5V7POHVVmc1Y2_w121n4bXC33uikyecXllrAEx0muE1DUQKHuaoMlk9EwmqGQfHXM76PpQ38xszp_JNLL7K8fHakjc4TUCu7WB3c7dCZ1vy3NBNsGb7DUKyMKDCxJO7vvvgB5_AKlPkLLEZi4UsQJCzHLtglnM0l9Uh9OTzdNKEkczZkSzihZajGAEK26FfRe1kUBycgcvIs7UJwIssrGwOIEBxTiwWyRyzA_shR8_EbSMv--uSWQuu"/>
+<h3 class="font-semibold text-sm text-foreground">Instrument Technology</h3>
+</div>
+<div class="flex flex-col items-center text-center space-y-3 p-4 bg-card/50 rounded-lg border border-border transition-colors hover:bg-muted/60 hover:border-brand-blue/50">
+<img alt="Cost Effective Remote Monitoring icon" class="h-10 w-10" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCEiHiZW6yULJaphp0-1-lRn4PQNBUSW84NJVIjeIadr75ZYAXLjjmtwAGbOJym3zd4lXipw1dgdU6xyAEkBGGqp_H6NbDbw-AUgdK8aBenfEu_SpEm9FpVJ2TPhP0InObtuBwImrhAwgLjGamb36DK4Fvd7tgOHbelMMNYUhGV8Mjml5NSlm4Gku1O322TmuELQXth8cMCvwzP-xoKCnZQ4H0DWpPfFmC9cWVnEUfUac_PgBK-kzLI1taGJe6pqJ3XyYd3t1Cb2Z91"/>
+<h3 class="font-semibold text-sm text-foreground">Cost-Effective Monitoring</h3>
+</div>
+</div>
+</div>
+<div class="space-y-12">
+<div class="text-center">
+<h2 class="text-4xl font-bold tracking-tight text-foreground">Product Applications</h2>
+<p class="mt-4 text-muted-foreground max-w-2xl mx-auto">Transforming industries with tailored software, systems, and management solutions.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+<div class="group relative overflow-hidden rounded-lg p-6 bg-card border border-border transition-all duration-300 hover:border-brand-blue/60 hover:shadow-2xl hover:shadow-brand-blue/10">
+<div class="glow-effect"></div>
+<div class="relative z-10">
+<span class="text-sm font-semibold uppercase tracking-wider text-brand-blue">Application</span>
+<h3 class="mt-3 text-xl font-bold text-foreground">Web, Mobile, &amp; Desktop Apps</h3>
+<p class="mt-2 text-muted-foreground">Customized applications to deliver exceptional user experiences and transform your ideas into reality.</p>
+</div>
+</div>
+<div class="group relative overflow-hidden rounded-lg p-6 bg-card border border-border transition-all duration-300 hover:border-brand-blue/60 hover:shadow-2xl hover:shadow-brand-blue/10">
+<div class="glow-effect"></div>
+<div class="relative z-10">
+<span class="text-sm font-semibold uppercase tracking-wider text-brand-blue">System</span>
+<h3 class="mt-3 text-xl font-bold text-foreground">Andon System</h3>
+<p class="mt-2 text-muted-foreground">Real-time system to quickly identify and address production issues, with secure and accessible data.</p>
+</div>
+</div>
+<div class="group relative overflow-hidden rounded-lg p-6 bg-card border border-border transition-all duration-300 hover:border-brand-blue/60 hover:shadow-2xl hover:shadow-brand-blue/10">
+<div class="glow-effect"></div>
+<div class="relative z-10">
+<span class="text-sm font-semibold uppercase tracking-wider text-brand-blue">Management</span>
+<h3 class="mt-3 text-xl font-bold text-foreground">Fleet Management System</h3>
+<p class="mt-2 text-muted-foreground">Optimize your fleet operations with real-time tracking, maintenance scheduling, and performance analytics.</p>
+</div>
+</div>
+<div class="group relative overflow-hidden rounded-lg p-6 bg-card border border-border transition-all duration-300 hover:border-brand-blue/60 hover:shadow-2xl hover:shadow-brand-blue/10">
+<div class="glow-effect"></div>
+<div class="relative z-10">
+<span class="text-sm font-semibold uppercase tracking-wider text-brand-blue">Control</span>
+<h3 class="mt-3 text-xl font-bold text-foreground">SCADA</h3>
+<p class="mt-2 text-muted-foreground">Supervisory Control and Data Acquisition systems for comprehensive industrial process monitoring.</p>
+</div>
+</div>
+<div class="group relative overflow-hidden rounded-lg p-6 bg-card border border-border transition-all duration-300 hover:border-brand-blue/60 hover:shadow-2xl hover:shadow-brand-blue/10">
+<div class="glow-effect"></div>
+<div class="relative z-10">
+<span class="text-sm font-semibold uppercase tracking-wider text-brand-blue">Products</span>
+<h3 class="mt-3 text-xl font-bold text-foreground">Wellintech Products</h3>
+<p class="mt-2 text-muted-foreground">Leading software solutions for industrial automation and data visualization, enhancing operational intelligence.</p>
+</div>
+</div>
+<div class="group relative overflow-hidden rounded-lg p-6 bg-card border border-border transition-all duration-300 hover:border-brand-blue/60 hover:shadow-2xl hover:shadow-brand-blue/10">
+<div class="glow-effect"></div>
+<div class="relative z-10">
+<span class="text-sm font-semibold uppercase tracking-wider text-brand-blue">Management</span>
+<h3 class="mt-3 text-xl font-bold text-foreground">Asset Management</h3>
+<p class="mt-2 text-muted-foreground">Maximize asset performance and longevity with our comprehensive tracking and maintenance solutions.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="space-y-12">
+<div class="text-center">
+<h2 class="text-4xl font-bold tracking-tight text-foreground">Industrial IoT Products</h2>
+<p class="mt-4 text-muted-foreground max-w-2xl mx-auto">Connecting your physical operations to the digital world with our state-of-the-art IIoT hardware and software.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div class="group relative p-6 border border-border rounded-lg bg-card/30 hover:bg-card/80 transition-colors">
+<h3 class="text-xl font-bold text-foreground">Security and Safety System</h3>
+<p class="mt-2 text-muted-foreground">Combined systems for intrusion prevention, fire protection, and gas detection.</p>
+<a class="absolute inset-0" href="#"><span class="sr-only">View Details</span></a>
+</div>
+<div class="group relative p-6 border border-border rounded-lg bg-card/30 hover:bg-card/80 transition-colors">
+<h3 class="text-xl font-bold text-foreground">One Gate System</h3>
+<p class="mt-2 text-muted-foreground">Efficient traffic flow and parking management with creative, independent solutions.</p>
+<a class="absolute inset-0" href="#"><span class="sr-only">View Details</span></a>
+</div>
+<div class="group relative p-6 border border-border rounded-lg bg-card/30 hover:bg-card/80 transition-colors">
+<h3 class="text-xl font-bold text-foreground">USS Tower Lamp</h3>
+<p class="mt-2 text-muted-foreground">Advanced signaling devices for industrial environments to indicate status and alerts.</p>
+<a class="absolute inset-0" href="#"><span class="sr-only">View Details</span></a>
+</div>
+<div class="group relative p-6 border border-border rounded-lg bg-card/30 hover:bg-card/80 transition-colors">
+<h3 class="text-xl font-bold text-foreground">RENITY ARTEMIS Ultra Wide Band</h3>
+<p class="mt-2 text-muted-foreground">High-precision location tracking and data communication for industrial IoT applications.</p>
+<a class="absolute inset-0" href="#"><span class="sr-only">View Details</span></a>
+</div>
+</div>
+<div class="mt-12 text-center">
+<a class="inline-flex items-center justify-center whitespace-nowrap rounded-md text-sm font-semibold transition-transform hover:scale-105 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 bg-primary text-primary-foreground hover:bg-primary/90 h-11 px-8" href="#">
+                                    View All IoT Products
+                                </a>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<footer class="bg-card/30 border-t border-border">
+<div class="container mx-auto px-4 sm:px-6 lg:px-8 py-16">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+<div class="lg:col-span-4">
+<div class="flex items-center space-x-3">
+<img alt="Company Logo" class="h-8 w-8" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAsZnoMbrCfwmTA0z9DmzsrP1bRDc-v9kFEU87CZcAje80pjKly9J5n1TaMfy6x72M0alFAxmrwUm6JM87S_u1gt8t5ZxLGvLr_VFEapfGC7sGlaFHUBhQDyEh-zGSQGKwghcT5qcCbPaBNQEKWhxnc2ICE6fuyp5XsqvYQ4MtfOFcSJ4yY2gvcjFDjU1PD094r2Otc86WsfxDJ8oNOXd2vbk9uU2-y5EP9GI3Katk_cs5KHj4WHsnJwzvjpN4w0mlFHBx8uPYAykZE"/>
+<span class="font-bold text-lg text-foreground">PT. UTAMA SINERGI SEJATI</span>
+</div>
+<p class="mt-4 text-sm text-muted-foreground max-w-sm">
+                            Your partner in industrial automation and digital transformation.
+                        </p>
+</div>
+<div class="lg:col-span-8 grid grid-cols-2 md:grid-cols-4 gap-8">
+<div>
+<h3 class="text-sm font-semibold text-foreground tracking-wider uppercase">Solutions</h3>
+<ul class="mt-4 space-y-3 text-sm">
+<li><a class="text-muted-foreground hover:text-foreground transition-colors" href="#">Automation</a></li>
+<li><a class="text-muted-foreground hover:text-foreground transition-colors" href="#">SCADA</a></li>
+<li><a class="text-muted-foreground hover:text-foreground transition-colors" href="#">IoT</a></li>
+<li><a class="text-muted-foreground hover:text-foreground transition-colors" href="#">Software</a></li>
+</ul>
+</div>
+<div>
+<h3 class="text-sm font-semibold text-foreground tracking-wider uppercase">Company</h3>
+<ul class="mt-4 space-y-3 text-sm">
+<li><a class="text-muted-foreground hover:text-foreground transition-colors" href="#">About</a></li>
+<li><a class="text-muted-foreground hover:text-foreground transition-colors" href="#">Portfolio</a></li>
+<li><a class="text-muted-foreground hover:text-foreground transition-colors" href="#">Careers</a></li>
+<li><a class="text-muted-foreground hover:text-foreground transition-colors" href="#">Contact</a></li>
+</ul>
+</div>
+<div>
+<h3 class="text-sm font-semibold text-foreground tracking-wider uppercase">Legal</h3>
+<ul class="mt-4 space-y-3 text-sm">
+<li><a class="text-muted-foreground hover:text-foreground transition-colors" href="#">Privacy</a></li>
+<li><a class="text-muted-foreground hover:text-foreground transition-colors" href="#">Terms</a></li>
+</ul>
+</div>
+<div>
+<h3 class="text-sm font-semibold text-foreground tracking-wider uppercase">Connect</h3>
+<ul class="mt-4 space-y-3 text-sm">
+<li><a class="text-muted-foreground hover:text-foreground transition-colors" href="#">LinkedIn</a></li>
+<li><a class="text-muted-foreground hover:text-foreground transition-colors" href="#">Twitter</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="mt-12 pt-8 border-t border-border text-center text-sm text-muted-foreground">
+<p>© 2024 PT. Utama Sinergi Sejati. All rights reserved.</p>
+</div>
+</div>
+</footer>
+</div>
+
+</body></html>

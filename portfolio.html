@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Portfolio Page</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<style type="text/tailwindcss">
+        @import url('https://fonts.googleapis.com/css2?family=Manrope:wght@200;300;400;500;600;700;800&display=swap');
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+        .material-symbols-outlined {
+            font-variation-settings:
+                'FILL' 0,
+                'wght' 400,
+                'GRAD' 0,
+                'opsz' 24
+        }
+    </style>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#137fec",
+                        "background-light": "#ffffff",
+                        "background-dark": "#0A0A0A",
+                        "neutral-100": "#F5F5F5",
+                        "neutral-200": "#E5E5E5",
+                        "neutral-800": "#262626",
+                        "neutral-900": "#171717",
+                    },
+                    fontFamily: {
+                        "display": ["Manrope", "sans-serif"],
+                        "body": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+</head>
+<body class="bg-background-light dark:bg-neutral-900 font-body text-slate-800 dark:text-slate-200">
+<div class="relative flex min-h-screen w-full flex-col overflow-x-hidden">
+<header class="sticky top-0 z-50 w-full bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-sm">
+<div class="container mx-auto">
+<div class="flex items-center justify-between whitespace-nowrap border-b border-neutral-200 dark:border-neutral-800 px-4 md:px-10 py-3">
+<div class="flex items-center gap-4 text-slate-900 dark:text-slate-50">
+<div class="size-6 text-primary">
+<svg fill="currentColor" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path d="M42.4379 44C42.4379 44 36.0744 33.9038 41.1692 24C46.8624 12.9336 42.2078 4 42.2078 4L7.01134 4C7.01134 4 11.6577 12.932 5.96912 23.9969C0.876273 33.9029 7.27094 44 7.27094 44L42.4379 44Z"></path>
+</svg>
+</div>
+<h2 class="text-lg font-bold tracking-tight font-display">PT. Utama Sinergi Sejati</h2>
+</div>
+<div class="hidden md:flex flex-1 justify-end items-center gap-8">
+<nav class="flex items-center gap-9 text-slate-900 dark:text-slate-50">
+<a class="text-sm font-medium hover:text-primary dark:hover:text-primary transition-colors" href="#">Home</a>
+<a class="text-sm font-medium hover:text-primary dark:hover:text-primary transition-colors" href="#">About</a>
+<a class="text-sm font-medium hover:text-primary dark:hover:text-primary transition-colors" href="#">Services</a>
+<a class="text-sm font-bold text-primary dark:text-primary" href="#">Portfolio</a>
+<a class="text-sm font-medium hover:text-primary dark:hover:text-primary transition-colors" href="#">Contact</a>
+</nav>
+<button class="flex min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-primary text-white text-sm font-bold shadow-sm hover:bg-primary/90 transition-colors">
+<span class="truncate">Request a Consultation</span>
+</button>
+</div>
+</div>
+</div>
+</header>
+<main class="flex-grow">
+<div class="container mx-auto px-4 py-16 md:py-24">
+<div class="text-left max-w-4xl mx-auto mb-16 md:mb-20">
+<h1 class="font-display text-5xl font-bold tracking-tight text-slate-900 dark:text-slate-50 sm:text-6xl md:text-7xl">
+                        Our Work
+                    </h1>
+<p class="mt-6 text-lg text-slate-600 dark:text-slate-400 max-w-2xl">
+                        Explore our portfolio of successful projects and see how we transform complex industrial challenges into tangible results.
+                    </p>
+</div>
+<div class="grid grid-cols-1 gap-12 lg:grid-cols-2 lg:gap-16">
+<a class="group block" href="#">
+<div class="mb-4 overflow-hidden rounded-lg">
+<div class="h-80 w-full bg-cover bg-center transition-transform duration-500 ease-in-out group-hover:scale-105" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBAdhq-wT_F7GVGgnaN1AMy9w9qfOSL29Q5WijbD7InZ-YRNX9pfHD5y8H-04PGjoK4K8eqibvQWdrMaGjjZCmvXVaIzbYYijNYRJwJQH9XNGcCoDVtw0CobGmLE8axtN2G4nVB3K9MrGEftIiE-o0WoxYryF3_aSMhVT-sB8R3H7RJM4d8ufTL9XtKRXjbtdVCgKpnKeJn6Pf2hZV3IeiHqBznUT--4h_oajZTSHHfkGi1oH7aNjFhmLE6DhS4aslRFjIS0D_CCgyn");'></div>
+</div>
+<div>
+<h3 class="font-display text-2xl font-bold text-slate-900 dark:text-slate-50 group-hover:text-primary dark:group-hover:text-primary">Sliding Door System</h3>
+<p class="mt-1 text-sm font-semibold uppercase tracking-wider text-primary">PT Sanghiang Perkasa</p>
+<p class="mt-3 text-slate-600 dark:text-slate-400">
+                                Implemented a high-speed, automated sliding door solution to streamline logistics and enhance security at their main production facility, significantly improving operational flow.
+                            </p>
+</div>
+</a>
+<a class="group block" href="#">
+<div class="mb-4 overflow-hidden rounded-lg">
+<div class="h-80 w-full bg-cover bg-center transition-transform duration-500 ease-in-out group-hover:scale-105" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuA8l6ipCBqtbCmM8ubnmiZOb3vCJmTqCkDKp-gjXnYkrJY5r6KUrOUm_kmUKU6ZVVP3aFR03H_WLW0tpL9ShQkUqMxX1F2pOLPoznuOmAnax5xZdbqiOH9dYjpMzrPYXy2n_64dmAikVsRLhCXrUmSLt7k_22UHdKna6YXWpNSbrbWPX-mIW1YZec3dqn24R0kW1RL9HURSJV9YNylHDf-dVFIQkio2uTdsEcLVni4lgUURqC0KoqXUUhsfEdwIel_saASIk-HbTsqM");'></div>
+</div>
+<div>
+<h3 class="font-display text-2xl font-bold text-slate-900 dark:text-slate-50 group-hover:text-primary dark:group-hover:text-primary">One Gate System</h3>
+<p class="mt-1 text-sm font-semibold uppercase tracking-wider text-primary">PT Kalbe Farma</p>
+<p class="mt-3 text-slate-600 dark:text-slate-400">
+                                Developed a comprehensive one-gate access control system, integrating vehicle and personnel tracking to bolster security and monitor all site movements efficiently.
+                            </p>
+</div>
+</a>
+<a class="group block" href="#">
+<div class="mb-4 overflow-hidden rounded-lg">
+<div class="h-80 w-full bg-cover bg-center transition-transform duration-500 ease-in-out group-hover:scale-105" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBxBp377vrnBqaUZ0g19_p52PBLB9VrfV0ymXc0Nl_WX_7d8r-W98BHxWeexEZL6qjcrdIsaMKmIVMt-NF0mPGINbHQ78L7Rce_HxOJl_Uk5bRshHVjwxW5YFh-J7YQPW8dkS4CS3WGyatmideZ3MvtWY4GPygFbJYzI6-PEn8q_mXwh4KNuT5EXGAsq4Vdf4zPY0R1Az7qkBCfY5SQha2KY6dX1kP6Mp5_74fbZXgIOw_ccDHLhmqKc5QYeoC7nINeKSXh4BTihZ-H");'></div>
+</div>
+<div>
+<h3 class="font-display text-2xl font-bold text-slate-900 dark:text-slate-50 group-hover:text-primary dark:group-hover:text-primary">Andon System</h3>
+<p class="mt-1 text-sm font-semibold uppercase tracking-wider text-primary">PT Indofood CBP</p>
+<p class="mt-3 text-slate-600 dark:text-slate-400">
+                                Deployed a state-of-the-art Andon system on their primary assembly line, providing real-time production status and alerts to minimize downtime and boost productivity.
+                            </p>
+</div>
+</a>
+<a class="group block" href="#">
+<div class="mb-4 overflow-hidden rounded-lg">
+<div class="h-80 w-full bg-cover bg-center transition-transform duration-500 ease-in-out group-hover:scale-105" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDisZ1ObxjQLNCXJ1EEvDZfCrWyYHqqsCJ-8BRI6UEyxtClNrCRvVaDos68G_CFYSXMqPNeu8iyKyT6L1Dnklz-Wh5cb0msQWMugjqV-GemhLSOWDQpKOBmlHnq5LOaYgLqRCkSJNZ7Utfxck2L75tVqu3Q4TRYICRkVHncDmXhPno8iXLbktvOVTHklWB9YfiVJO8UoUaIJX46iwhkC6FzqNsSDU83PmbrxSrqH5__50wjzKCQVvuWyLV3SHWfx-udUCFykBqEhpkB");'></div>
+</div>
+<div>
+<h3 class="font-display text-2xl font-bold text-slate-900 dark:text-slate-50 group-hover:text-primary dark:group-hover:text-primary">Fleet Management System</h3>
+<p class="mt-1 text-sm font-semibold uppercase tracking-wider text-primary">PT Sari Roti</p>
+<p class="mt-3 text-slate-600 dark:text-slate-400">
+                                Engineered a robust fleet management system with GPS tracking and route optimization, enabling efficient delivery scheduling and reducing fuel consumption across their distribution network.
+                            </p>
+</div>
+</a>
+</div>
+</div>
+</main>
+<footer class="bg-neutral-100 dark:bg-neutral-900 text-slate-600 dark:text-slate-400">
+<div class="container mx-auto px-4 py-16">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-12">
+<div class="col-span-1 md:col-span-2 lg:col-span-1">
+<div class="flex items-center gap-3 mb-4">
+<div class="size-6 text-primary">
+<svg fill="currentColor" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path d="M42.4379 44C42.4379 44 36.0744 33.9038 41.1692 24C46.8624 12.9336 42.2078 4 42.2078 4L7.01134 4C7.01134 4 11.6577 12.932 5.96912 23.9969C0.876273 33.9029 7.27094 44 7.27094 44L42.4379 44Z"></path>
+</svg>
+</div>
+<h3 class="text-lg font-bold text-slate-900 dark:text-slate-50 font-display">PT. Utama Sinergi Sejati</h3>
+</div>
+<p class="text-sm">Your trusted partner in industrial automation and system integration.</p>
+</div>
+<div>
+<h4 class="font-semibold text-slate-900 dark:text-slate-50 mb-4">Quick Links</h4>
+<ul class="space-y-3">
+<li><a class="hover:text-primary transition-colors text-sm" href="#">Home</a></li>
+<li><a class="hover:text-primary transition-colors text-sm" href="#">About Us</a></li>
+<li><a class="hover:text-primary transition-colors text-sm" href="#">Services</a></li>
+<li><a class="hover:text-primary transition-colors text-sm" href="#">Portfolio</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-semibold text-slate-900 dark:text-slate-50 mb-4">Contact Us</h4>
+<ul class="space-y-3 text-sm">
+<li class="flex items-center gap-3">
+<span class="material-symbols-outlined text-lg">mail</span>
+<span>contact@uss.co.id</span>
+</li>
+<li class="flex items-center gap-3">
+<span class="material-symbols-outlined text-lg">call</span>
+<span>(021) 123-4567</span>
+</li>
+</ul>
+</div>
+<div>
+<h4 class="font-semibold text-slate-900 dark:text-slate-50 mb-4">Location</h4>
+<p class="text-sm">Jln. Industri Utama No. 1, Cikarang, Bekasi, Indonesia 17530</p>
+</div>
+</div>
+<div class="mt-16 pt-8 border-t border-neutral-200 dark:border-neutral-800 text-center text-sm">
+<p>© 2024 PT. Utama Sinergi Sejati. All Rights Reserved.</p>
+</div>
+</div>
+</footer>
+</div>
+
+</body></html>
